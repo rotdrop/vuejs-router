@@ -127,6 +127,7 @@
     "./dist/*": "./dist/*"
   },
   "scripts": {
+    "prepare": "npm run build",
     "dev": "vitest --ui",
     "build": "tsdown",
     "build:playground": "vue-tsc --noEmit && vite build --config playground/vite.config.ts",
